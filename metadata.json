@@ -1,0 +1,6 @@
+{
+  "name": "Gem Pop",
+  "description": "Gem Pop native Android match-3 puzzle game project (Kotlin, Jetpack Compose, Material 3, Room, DataStore).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
